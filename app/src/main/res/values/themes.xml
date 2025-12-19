@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ECalc" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FBC02D</item>
+        <item name="colorOnPrimary">#000000</item>
+        <item name="colorSecondary">#FFD54F</item>
+    </style>
+
+</resources>
